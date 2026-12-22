@@ -1,0 +1,29 @@
+Atlantis Kribi - site immersif au scroll (projet concept), version 2
+
+TESTER EN LOCAL
+1. Dezippe ce dossier.
+2. Ouvre-le dans VS Code, installe l'extension Live Server.
+3. Clic droit sur index.html > Open with Live Server.
+(Un double-clic sur index.html ne charge pas les images dans tous les navigateurs.)
+
+A REMPLACER AVANT DE PUBLIER
+- Numero WhatsApp : en haut de script.js, WHATSAPP_NUMBER (indicatif pays + numero, sans + ni espaces).
+- E-mail : dans index.html, cherche hello@example.com.
+- Adresse de l'image de partage : dans index.html, balise og:image (mets l'adresse reelle de ton site).
+
+PUBLIER (GitHub Pages)
+  git init -b main
+  git add .
+  git commit -m "Atlantis Kribi concept site"
+  git remote add origin https://github.com/Yanicfred/atlantis-kribi.git
+  git push -u origin main
+Puis GitHub > Settings > Pages > branche main, dossier / (root).
+
+SCENES
+Les scenes 1 (vue aerienne) et 6 (plage) sont des mouvements de camera crees par code.
+Envoie les clips Canva correspondants pour les remplacer par de vraies animations.
+
+MODIFIER
+- Textes de la visite : index.html, blocs class="caption" (un par scene)
+- Reglages (vitesse, lissage, nombre d'images) : en haut de script.js
+- Couleurs et polices : variables en haut de style.css

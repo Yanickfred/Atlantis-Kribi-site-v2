@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlantis Kribi | Beach hotel on the Kribi coast (concept project)</title>
+  <meta name="description" content="Atlantis Kribi is a fictional beach hotel on the Kribi coast, Cameroon: a concept website with a scroll-driven tour, the suite, the terrace restaurant and a stay request form.">
+  <meta name="theme-color" content="#0E1B1D">
+
+  <!-- Aperçu de partage : remplace l'adresse par celle de ton site une fois publié -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Atlantis Kribi">
+  <meta property="og:description" content="A beach hotel where the forest meets the Atlantic (concept project).">
+  <meta property="og:image" content="https://yanicfred.github.io/atlantis-kribi/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="images/aerial-1600.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+  <a class="skip" href="#hotel">Skip the tour</a>
+
+  <div id="loader" role="status" aria-live="polite">
+    <div class="water" id="water"></div>
+    <div class="loader-inner">
+      <p class="loader-name">Atlantis Kribi</p>
+      <p class="loader-pct"><span id="loader-pct">0</span>%</p>
+    </div>
+  </div>
+
+  <header class="site" id="site-header">
+    <a class="brand" href="#top" aria-label="Atlantis Kribi, back to the top">Atlantis Kribi</a>
+    <p class="coords" aria-label="Coordinates: 2 degrees 56 minutes north, 9 degrees 54 minutes east">2°56′N&nbsp;&nbsp;9°54′E</p>
+    <div class="head-actions">
+      <a class="btn btn-glass head-cta" href="#reserve">Request a stay</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <nav class="menu-inner" aria-label="Main">
+      <div class="menu-group">
+        <p class="menu-title">The tour</p>
+        <ol class="menu-tour">
+          <li><button type="button" data-goto="0">Arrival</button></li>
+          <li><button type="button" data-goto="1">Lobby</button></li>
+          <li><button type="button" data-goto="2">Restaurant</button></li>
+          <li><button type="button" data-goto="3">Pool</button></li>
+          <li><button type="button" data-goto="4">Suite</button></li>
+          <li><button type="button" data-goto="5">Beach</button></li>
+        </ol>
+      </div>
+      <div class="menu-group">
+        <p class="menu-title">The hotel</p>
+        <ul class="menu-pages">
+          <li><a href="#suite">The suite</a></li>
+          <li><a href="#dining">Dinner on the terrace</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reserve">Request a stay</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <section id="stage" aria-label="Guided tour of the hotel">
+      <div class="sticky">
+        <canvas id="screen" aria-hidden="true"></canvas>
+        <div class="shade"></div>
+
+        <div class="captions">
+          <article class="caption caption-hero" data-caption="0">
+            <h1>Atlantis Kribi</h1>
+            <p>A beach hotel where the forest meets the Atlantic.</p>
+            <p class="hint">Scroll to begin the tour</p>
+          </article>
+          <article class="caption" data-caption="1">
+            <h2>Arrive under teak</h2>
+            <p>A double-height hall of wood and marble, open on both sides to the garden.</p>
+          </article>
+          <article class="caption" data-caption="2">
+            <h2>Dinner faces the sunset</h2>
+            <p>Tables on the terrace, set for the hour when the sun meets the water.</p>
+          </article>
+          <article class="caption" data-caption="3">
+            <h2>A pool that ends at the sea</h2>
+            <p>One long pool, then the open ocean.</p>
+          </article>
+          <article class="caption" data-caption="4">
+            <h2>Wake to the horizon</h2>
+            <p>Tall glass doors open onto a private balcony above the beach.</p>
+          </article>
+          <article class="caption" data-caption="5">
+            <h2>Stay for the evening</h2>
+            <p>White sand, wooden loungers and the last light of the day.</p>
+            <a class="btn btn-glass" href="#reserve">Request a stay</a>
+          </article>
+        </div>
+
+        <nav class="gauge" id="gauge" aria-label="Tour chapters">
+          <div class="ruler" aria-hidden="true"></div>
+          <ol class="gauge-list" id="gauge-list">
+            <li><button type="button" data-goto="0">Arrival</button></li>
+            <li><button type="button" data-goto="1">Lobby</button></li>
+            <li><button type="button" data-goto="2">Restaurant</button></li>
+            <li><button type="button" data-goto="3">Pool</button></li>
+            <li><button type="button" data-goto="4">Suite</button></li>
+            <li><button type="button" data-goto="5">Beach</button></li>
+          </ol>
+          <div class="mark" id="gauge-mark" aria-hidden="true"></div>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="hotel">
+      <div class="wrap">
+        <p class="lead">Atlantis Kribi is a beach hotel built around the water: a long pool, a terrace for dinner and rooms that open onto the sea.</p>
+        <p class="fine">This website is a concept project. The hotel and its details are fictional.</p>
+      </div>
+    </section>
+
+    <section class="section section--linen" id="suite">
+      <div class="wrap split">
+        <figure class="photo">
+          <img src="images/suite-1600.webp" srcset="images/suite-800.webp 800w, images/suite-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" width="1600" height="900" loading="lazy" alt="A hotel suite with a large white bed and sliding glass doors open to a balcony facing the ocean at sunset.">
+        </figure>
+        <div class="copy">
+          <h2>The suite</h2>
+          <p>The bed faces the glass doors. Open them and the room becomes a balcony over the beach. Breakfast is served outside, with the sea in front of you.</p>
+          <dl class="facts">
+            <div><dt>View</dt><dd>Ocean</dd></div>
+            <div><dt>Bed</dt><dd>King</dd></div>
+            <div><dt>Balcony</dt><dd>Private, facing the beach</dd></div>
+            <div><dt>Breakfast</dt><dd>Served on the balcony</dd></div>
+          </dl>
+          <a class="btn btn-solid" href="#reserve">Request this suite</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="dining">
+      <div class="wrap split split--flip">
+        <figure class="photo">
+          <img src="images/restaurant-1600.webp" srcset="images/restaurant-800.webp 800w, images/restaurant-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" width="1600" height="900" loading="lazy" alt="Tables with white tablecloths and candles on a wooden terrace, with palm trees and the sun setting over the sea.">
+        </figure>
+        <div class="copy">
+          <h2>Dinner on the terrace</h2>
+          <p>The kitchen cooks what the coast offers: fish from the morning catch, fruit from the region, bread baked on site. Tables are set outside, facing west.</p>
+          <dl class="facts">
+            <div><dt>Dinner</dt><dd>From 6:30 pm</dd></div>
+            <div><dt>Seating</dt><dd>Terrace and indoor hall</dd></div>
+            <div><dt>Dress</dt><dd>Smart casual</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--linen" id="gallery">
+      <div class="wrap">
+        <div class="gallery-head">
+          <h2>Around the hotel</h2>
+          <div class="gallery-btns">
+            <button type="button" class="btn btn-line" id="gal-prev">Previous</button>
+            <button type="button" class="btn btn-line" id="gal-next">Next</button>
+          </div>
+        </div>
+      </div>
+      <div class="strip" id="strip" tabindex="0" role="region" aria-label="Photo gallery, scroll sideways">
+        <figure><img src="images/aerial-800.webp" width="800" height="450" loading="lazy" alt="Aerial view of the white hotel buildings, the pool and the beach at sunrise."><figcaption>The hotel from above</figcaption></figure>
+        <figure><img src="images/lobby-800.webp" width="800" height="450" loading="lazy" alt="The hotel lobby with a wooden roof, marble floor and tropical plants."><figcaption>The lobby</figcaption></figure>
+        <figure><img src="images/pool-800.webp" width="800" height="450" loading="lazy" alt="An infinity pool with wooden loungers, palm trees and the ocean behind."><figcaption>The pool</figcaption></figure>
+        <figure><img src="images/restaurant-800.webp" width="800" height="450" loading="lazy" alt="The terrace restaurant at sunset."><figcaption>The terrace</figcaption></figure>
+        <figure><img src="images/suite-800.webp" width="800" height="450" loading="lazy" alt="The suite and its balcony view."><figcaption>The suite</figcaption></figure>
+        <figure><img src="images/beach-800.webp" width="800" height="450" loading="lazy" alt="The private beach at sunset with umbrellas and loungers."><figcaption>The beach</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section section--abyss" id="reserve">
+      <div class="wrap reserve">
+        <div class="copy">
+          <h2>Request a stay</h2>
+          <p>Send your dates and the number of guests. The message opens in WhatsApp, ready to send, and the hotel answers there.</p>
+        </div>
+        <form id="booking" novalidate>
+          <div class="field">
+            <label for="arrive">Arrival</label>
+            <input type="date" id="arrive" name="arrive" required>
+          </div>
+          <div class="field">
+            <label for="depart">Departure</label>
+            <input type="date" id="depart" name="depart" required>
+          </div>
+          <div class="field">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <p class="error" id="form-error" role="alert"></p>
+          <div class="actions">
+            <button class="btn btn-glass" type="submit">Send on WhatsApp</button>
+            <a class="alt" href="mailto:hello@example.com?subject=Stay%20request%20-%20Atlantis%20Kribi">Write by email instead</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p class="foot-name">Atlantis Kribi</p>
+      <p>Kribi coast, South Region, Cameroon (fictional address)</p>
+      <p>Concept project. Website by Yanick, 2026.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
